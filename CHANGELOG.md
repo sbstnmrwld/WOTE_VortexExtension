@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/tpnx/WOTE_VortexExtension/compare/v1.0.2...v1.0.3) (2026-12-05)
+
+
+### Bug Fixes
+
+* use tpnx as the only author name ([#5](https://github.com/tpnx/WOTE_VortexExtension/issues/5)) ([e5b253d](https://github.com/tpnx/WOTE_VortexExtension/commit/e5b253d29145ad0330115562277cfa07e5cb24d4))
+
 ## [1.0.2](https://github.com/tpnx/WOTE_VortexExtension/compare/v1.0.1...v1.0.2) (2026-12-05)
 
 
