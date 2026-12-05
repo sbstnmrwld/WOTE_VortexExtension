@@ -2,9 +2,9 @@
 
 ![WOTE_VortexExtension](https://raw.githubusercontent.com/sbstnmrwld/WOTE_VortexExtension/main/docs/banner.jpg)
 
-[Vortex](https://www.nexusmods.com/about/vortex/) support for **Wielders of the Essence**: Vortex finds the game, installs BepInEx and manages your BepInEx mods.
+**[Download on Nexus Mods](https://www.nexusmods.com/site/mods/2684)** · [GitHub releases](https://github.com/sbstnmrwld/WOTE_VortexExtension/releases/latest) · [More mods by tpnx](https://www.nexusmods.com/profile/tpnx)
 
-On Nexus Mods: [Wielders of the Essence Vortex Extension](https://www.nexusmods.com/site/mods/2684)
+[Vortex](https://www.nexusmods.com/about/vortex/) support for **Wielders of the Essence**: Vortex finds the game, installs BepInEx and manages your BepInEx mods.
 
 ## Features
 
@@ -14,11 +14,20 @@ On Nexus Mods: [Wielders of the Essence Vortex Extension](https://www.nexusmods.
 - Keeps the layout of mods packed with a `BepInEx\` folder, so they do not end up in `BepInEx\plugins\BepInEx\plugins\`.
 - Starts the game from Vortex.
 
+## Requirements
+
+- [Vortex](https://www.nexusmods.com/about/vortex/)
+- The Steam version of Wielders of the Essence
+
 ## Installation
+
+### With Vortex
 
 In Vortex, open **Games**, search for "Wielders of the Essence" and click **Manage**. Vortex downloads the extension itself.
 
-To install it by hand, download `WOTE_VortexExtension-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/WOTE_VortexExtension/releases/latest) and drop it onto the drop zone under **Extensions** in Vortex. Restart Vortex afterwards.
+### Manual
+
+Download `WOTE_VortexExtension-<version>.zip` from the [latest release](https://github.com/sbstnmrwld/WOTE_VortexExtension/releases/latest) and drop it onto the drop zone under **Extensions** in Vortex. Restart Vortex afterwards.
 
 ## How it works
 
@@ -28,7 +37,7 @@ To install it by hand, download `WOTE_VortexExtension-<version>.zip` from the [l
 | `info.json` | Name, version and Nexus game id (11083) of the extension. |
 | `gameart.png` | The picture Vortex shows for the game. |
 
-## Limitations
+## Known limitations
 
 - Only the Steam version is detected. With another store, set the game folder by hand in Vortex.
 - Tested with BepInEx 5.4.23.6. BepInEx 6 is not supported.
