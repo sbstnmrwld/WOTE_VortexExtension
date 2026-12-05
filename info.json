@@ -1,0 +1,9 @@
+{
+  "id": "Wielders of the Essence Vortex Extension",
+  "name": "Wielders of the Essence",
+  "author": "tpnx",
+  "version": "1.0.1",
+  "gameId": 11083,
+  "type": "game",
+  "description": "Vortex support for Wielders of the Essence (BepInEx 5). Author: https://www.nexusmods.com/profile/tpnx"
+}
