@@ -1,5 +1,7 @@
 # WOTE_VortexExtension
 
+![WOTE_VortexExtension](https://raw.githubusercontent.com/sbstnmrwld/WOTE_VortexExtension/main/docs/banner.jpg)
+
 [Vortex](https://www.nexusmods.com/about/vortex/) support for **Wielders of the Essence**: Vortex finds the game, installs BepInEx and manages your BepInEx mods.
 
 On Nexus Mods: [Wielders of the Essence Vortex Extension](https://www.nexusmods.com/site/mods/2684)
@@ -33,11 +35,12 @@ To install it by hand, download `WOTE_VortexExtension-<version>.zip` from the [l
 
 ## AI disclosure
 
-This extension was made by sbstnmrwld with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
+This extension was made by sbstnmrwld aka tpnx with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
 
 - **AI-generated:** the JavaScript code and this README, written by Claude based on sbstnmrwld's design and requests.
 - **Done by a human:** the design, decisions and testing in Vortex and the game, all by sbstnmrwld.
-- **Not included:** AI-generated images, audio, voices or models.
+- **Images:** the banner at the top of this README and the header and title images of the Nexus Mods page were created with Claude Code: a drawn emblem and text over a blurred game screenshot.
+- **Not included:** the extension's files contain no AI-generated images, audio, voices or models.
 
 Commits made with AI help name Claude as co-author.
 
