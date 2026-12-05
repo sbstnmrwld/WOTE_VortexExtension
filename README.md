@@ -35,7 +35,7 @@ To install it by hand, download `WOTE_VortexExtension-<version>.zip` from the [l
 
 ## AI disclosure
 
-This extension was made by sbstnmrwld with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
+This extension was made by sbstnmrwld aka tpnx with the help of AI: [Claude Code](https://claude.com/claude-code) by Anthropic.
 
 - **AI-generated:** the JavaScript code and this README, written by Claude based on sbstnmrwld's design and requests.
 - **Done by a human:** the design, decisions and testing in Vortex and the game, all by sbstnmrwld.
